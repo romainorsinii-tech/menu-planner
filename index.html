@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planificateur de Menus Hebdomadaires</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍽️ Planificateur de Menus Hebdomadaires</h1>
+        </header>
+
+        <!-- Section Gestion des plats favoris -->
+        <section class="favorites-section">
+            <h2>Mes plats favoris</h2>
+            <form id="dishForm" class="dish-form">
+                <input type="text" id="dishName" placeholder="Nom du plat" required>
+                <select id="dishSeason" required>
+                    <option value="">Saison</option>
+                    <option value="printemps">Printemps</option>
+                    <option value="ete">Été</option>
+                    <option value="automne">Automne</option>
+                    <option value="hiver">Hiver</option>
+                    <option value="toutes">Toutes saisons</option>
+                </select>
+                <select id="dishType" required>
+                    <option value="">Type de plat</option>
+                    <option value="viande">Viande</option>
+                    <option value="poisson">Poisson</option>
+                    <option value="vegetarien">Végétarien</option>
+                    <option value="vegan">Vegan</option>
+                    <option value="pates">Pâtes</option>
+                    <option value="riz">Riz</option>
+                    <option value="soupe">Soupe</option>
+                    <option value="salade">Salade</option>
+                </select>
+                <button type="submit">Ajouter le plat</button>
+            </form>
+            
+            <div class="favorites-list" id="favoritesList">
+                <!-- Les plats favoris seront affichés ici -->
+            </div>
+        </section>
+
+        <!-- Section Préférences hebdomadaires -->
+        <section class="weekly-preferences">
+            <h2>Préférences pour la semaine</h2>
+            <form id="weeklyForm" class="weekly-form">
+                <div class="preference-row">
+                    <label for="weekSeason">Saison souhaitée :</label>
+                    <select id="weekSeason" required>
+                        <option value="printemps">Printemps</option>
+                        <option value="ete">Été</option>
+                        <option value="automne">Automne</option>
+                        <option value="hiver">Hiver</option>
+                        <option value="toutes">Toutes saisons</option>
+                    </select>
+                </div>
+                <div class="preference-row">
+                    <label for="weekType">Type de plat préféré :</label>
+                    <select id="weekType" required>
+                        <option value="tous">Tous types</option>
+                        <option value="viande">Viande</option>
+                        <option value="poisson">Poisson</option>
+                        <option value="vegetarien">Végétarien</option>
+                        <option value="vegan">Vegan</option>
+                    </select>
+                </div>
+                <button type="submit">Générer le planning</button>
+            </form>
+        </section>
+
+        <!-- Section Planning de la semaine -->
+        <section class="weekly-planning" id="weeklyPlanning" style="display: none;">
+            <h2>Planning de la semaine</h2>
+            <div class="planning-grid" id="planningGrid">
+                <!-- Le planning sera généré ici -->
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
